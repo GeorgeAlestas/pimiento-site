@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pimiento Support</title>
+  <meta name="description" content="Help and support for Pimiento, a pomodoro-style focus timer for the Mac menu bar.">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header class="hero">
+    <img src="icon.png" alt="Pimiento icon: a red bell pepper with clock hands">
+    <h1>Pimiento</h1>
+    <p class="tagline">A pomodoro-style focus timer that lives in your Mac's menu bar.</p>
+    <div class="buttons">
+      <a class="button primary" href="mailto:alestasg@gmail.com?subject=Pimiento%20support">Email support</a>
+      <a class="button" href="privacy.html">Privacy policy</a>
+    </div>
+  </header>
+
+  <h2>Getting started</h2>
+  <p>Pimiento runs in the menu bar and has no Dock icon. After opening it, look for the red bell pepper at the top right of your screen and click it to open the timer.</p>
+  <p>Type what you're working on (optional), then click <strong>Start</strong> or press <kbd>Return</kbd>. You can start and pause from anywhere with <kbd>⌃</kbd><kbd>⌥</kbd><kbd>P</kbd> (Control-Option-P).</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="card">
+    <details>
+      <summary>I opened Pimiento but can't see it</summary>
+      <p>Pimiento only appears in the menu bar. If your menu bar is crowded (especially on MacBooks with a notch), its icon may be hidden behind other icons. Try quitting a few other menu bar apps, and check <strong>System Settings → Menu Bar</strong> that Pimiento is allowed to appear. <kbd>⌃</kbd><kbd>⌥</kbd><kbd>P</kbd> still starts and pauses the timer even when the icon is hidden.</p>
+    </details>
+    <details>
+      <summary>Notifications don't appear</summary>
+      <p>Open <strong>System Settings → Notifications → Pimiento</strong> and turn on <strong>Allow notifications</strong>. The "Start break" / "Start focus" buttons on a notification show when you hover over the banner; choose the <strong>Alerts</strong> style there to always show them.</p>
+    </details>
+    <details>
+      <summary>How do I change the session and break lengths?</summary>
+      <p>Click the menu bar icon and use the one-click presets (25/5, 50/10, 90/20), or open the <strong>Settings</strong> tab (gear) to set focus, short break and long break lengths, how often long breaks come, and your daily goal. <strong>+5 min</strong> extends the current phase.</p>
+    </details>
+    <details>
+      <summary>Focus sounds, the break reminder and the mini timer</summary>
+      <ul>
+        <li><strong>Focus sound</strong> (Settings): rain, brown noise or a fireplace, played only while a focus session runs.</li>
+        <li><strong>Full-screen break reminder</strong> (Settings): shown when a break starts. Press <kbd>Esc</kbd> or click Dismiss to close it, or turn it off.</li>
+        <li><strong>Floating mini timer</strong> (Settings, or the button at the bottom of the popover): a small countdown that stays on top. Drag it anywhere; right-click it for Skip, Restart and Hide.</li>
+        <li><strong>Menu bar</strong> (Settings): show the icon with a countdown, with a progress ring, or on its own.</li>
+      </ul>
+    </details>
+    <details>
+      <summary>Can I control Pimiento from Shortcuts, Raycast or Alfred?</summary>
+      <p>Yes. Open these links, for example with the Shortcuts "Open URLs" action:</p>
+      <table>
+        <tr><td><code>pimiento://start</code></td><td>Start or resume (add <code>?task=Emails</code> to set the task)</td></tr>
+        <tr><td><code>pimiento://pause</code></td><td>Pause</td></tr>
+        <tr><td><code>pimiento://toggle</code></td><td>Start or pause</td></tr>
+        <tr><td><code>pimiento://skip</code></td><td>Skip to the next phase</td></tr>
+        <tr><td><code>pimiento://reset</code></td><td>Restart the current phase</td></tr>
+        <tr><td><code>pimiento://extend</code></td><td>Add 5 minutes</td></tr>
+        <tr><td><code>pimiento://task?name=Emails</code></td><td>Set the task without starting</td></tr>
+        <tr><td><code>pimiento://mini</code></td><td>Show or hide the mini timer</td></tr>
+      </table>
+      <p>Write spaces in task names as <code>%20</code>, e.g. <code>pimiento://start?task=Deep%20work</code>.</p>
+    </details>
+    <details>
+      <summary>How do I make Pimiento open when I log in?</summary>
+      <p>Open the <strong>Settings</strong> tab and tick <strong>Launch at login</strong>. You can also manage it in <strong>System Settings → General → Login Items</strong>.</p>
+    </details>
+    <details>
+      <summary>Where is my data, and how do I delete it?</summary>
+      <p>Your settings and session history stay on your Mac and are never sent anywhere. See the <a href="privacy.html">privacy policy</a>. To erase them, quit Pimiento, then in Finder choose <strong>Go → Go to Folder…</strong>, enter <code>~/Library/Containers/com.georgealestas.pimiento</code> and move that folder to the Trash.</p>
+    </details>
+    <details>
+      <summary>How do I get a refund?</summary>
+      <p>Purchases are handled by Apple. Request a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+    </details>
+    <details>
+      <summary>What do I need to run Pimiento?</summary>
+      <p>macOS 13 Ventura or later, on a Mac with Apple silicon or an Intel processor.</p>
+    </details>
+  </div>
+
+  <h2>Contact</h2>
+  <p>Questions, bugs or ideas? Email <a href="mailto:alestasg@gmail.com?subject=Pimiento%20support">alestasg@gmail.com</a>. It helps to include your macOS version and Pimiento's version (in Finder, select Pimiento in Applications and choose <strong>File → Get Info</strong>).</p>
+
+  <footer>
+    © 2026 Georgios Alestas · <a href="privacy.html">Privacy policy</a>
+  </footer>
+</main>
+</body>
+</html>
